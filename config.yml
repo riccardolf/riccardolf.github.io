@@ -1,6 +1,7 @@
 baseURL: "https://riccardolofaro.it/"
 title: Riccardo Lo Faro
-paginate: 5
+pagination:
+  pagerSize: 5
 theme: PaperMod
 
 enableRobotsTXT: true
@@ -8,7 +9,9 @@ buildDrafts: false
 buildFuture: false
 buildExpired: false
 enableEmoji: true
-googleAnalytics: G-K57GEFSV09
+services:
+  googleAnalytics:
+    id: G-K57GEFSV09
 
 minify:
   disableXML: true
@@ -20,7 +23,7 @@ params:
   description: "Riccardo Lo Faro Personal Website"
   keywords: [ Personal Website, Software Engineer, Riccardo, Lo Faro]
   # author: ["Me", "You"] # multiple authors
-  images: [ "<link or path of image for opengraph, twitter-cards>" ]
+  images: [ "img-profile-cropped.jpg" ]
   DateFormat: "January 2, 2006"
   defaultTheme: auto # dark, light
   disableThemeToggle: false
@@ -60,16 +63,16 @@ params:
   profileMode:
     enabled: true # needs to be explicitly set
     title: Hello there! I'm Riccardo
-    subtitle: Not Your Average Software Engineer
+    subtitle: Team Leader at ShippyPro · Software Engineering, Cloud & Data
     imageUrl: "img-profile-cropped.jpg"
     imageWidth: 120
     imageHeight: 120
     imageTitle: Riccardo Lo Faro
-  #    buttons:
-  #      - name: Posts
-  #        url: posts
-  #      - name: Tags
-  #        url: tags
+    buttons:
+      - name: About me
+        url: /about
+      - name: Now
+        url: /now
 
   # home-info mode
   homeInfoParams:
@@ -101,9 +104,13 @@ menu:
   main:
     - identifier: home
       name: Home
-      url:
+      url: "/"
       weight: 1
     - identifier: about
       name: About me
       url: /about
       weight: 2
+    - identifier: now
+      name: Now
+      url: /now
+      weight: 3
