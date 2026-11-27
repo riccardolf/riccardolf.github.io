@@ -63,14 +63,12 @@ params:
   profileMode:
     enabled: true # needs to be explicitly set
     title: Hello there! I'm Riccardo
-    subtitle: Team Leader at ShippyPro · Software Engineering, Cloud & Data
+    subtitle: Team Leader at ShippyPro
     imageUrl: "img-profile-cropped.jpg"
     imageWidth: 120
     imageHeight: 120
     imageTitle: Riccardo Lo Faro
     buttons:
-      - name: About me
-        url: /about
       - name: Now
         url: /now
 
@@ -106,11 +104,7 @@ menu:
       name: Home
       url: "/"
       weight: 1
-    - identifier: about
-      name: About me
-      url: /about
-      weight: 2
     - identifier: now
       name: Now
       url: /now
-      weight: 3
+      weight: 2

@@ -2,10 +2,10 @@
 title: "Now"
 ---
 
-What I’m focused on right now:
+I'm a Team Leader at [ShippyPro](https://www.shippypro.com), working remotely from Reggio Calabria, Italy.
 
-- **Work:** Leading an engineering team at [ShippyPro](https://www.shippypro.com), balancing technical direction, delivery, and helping people grow.
-- **Location:** Working remotely from Florence, Italy.
-- **Life:** Chasing wind for kitesurfing and taking photos whenever I can.
+I lead a team focused on integrations, working mainly with PHP, Laravel, and AWS.
+
+Outside of work, I spend my free time chasing wind for kitesurfing and playing with LLMs.
 
 *Inspired by [nownownow.com](https://nownownow.com/about).*
